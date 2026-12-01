@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Colors -->
+    <color name="app_bg_dark">#1B3845</color>
+    <color name="app_gold">#EB9D0C</color>
+    <color name="app_card_light">#D8E7F0</color>
+    <color name="app_button_blue">#276795</color>
+
+    <!-- Quiz Template Colors (exact to attached mockup) -->
+    <color name="quiz_primary">#1976D2</color>
+    <color name="quiz_bg">#EAF0F8</color>
+    <color name="quiz_card_summary">#F3F7FC</color>
+    <color name="quiz_card_white">#FFFFFF</color>
+    <color name="quiz_option_item">#EDF4FC</color>
+    <color name="quiz_btn_next">#D6E4F0</color>
+    <color name="quiz_correct_green">#2E7D32</color>
+    <color name="quiz_wrong_red">#D32F2F</color>
+</resources>

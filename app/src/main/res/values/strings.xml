@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Projeto PDM II</string>
+    <string name="title_quiz">Quiz</string>
+    <string name="title_home">Home</string>
+    <string name="title_sobre">Sobre o App</string>
+    <string name="title_player">Player de Música</string>
+    <string name="title_slides">Bandas &amp; Slides</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_quiz">Quiz</string>
+    <string name="menu_player">Player de Música</string>
+    <string name="menu_slides">Slides de Bandas</string>
+    <string name="menu_sobre">Sobre</string>
+    <string name="nav_header_subtitle">Música &amp; Quiz Interativo</string>
+
+    <string name="acertos_label">Acertos</string>
+    <string name="erros_label">Erros</string>
+    <string name="acertos_format">Acertos: %d</string>
+    <string name="erros_format">Erros: %d</string>
+    <string name="pergunta_contador_format">Pergunta %d/%d</string>
+    <string name="porcentagem_format">%d%%</string>
+
+    <string name="btn_verificar">Verificar</string>
+    <string name="btn_proximo">Próximo</string>
+    <string name="btn_ir_para_quiz">Ir para o Quiz</string>
+    <string name="btn_voltar_inicio">Voltar para a Tela Inicial</string>
+    <string name="btn_voltar">Voltar</string>
+
+    <string name="trabalho_dificilimo">TRABALHO DIFICILIMO</string>
+    <string name="default_text">TextView</string>
+    <string name="default_pergunta">Qual componente do Android é usado para exibir um texto na tela?</string>
+    <string name="default_opcao_button">Button</string>
+    <string name="default_opcao_textview">TextView</string>
+    <string name="default_opcao_imageview">ImageView</string>
+    <string name="default_opcao_seekbar">SeekBar</string>
+
+    <string name="home_hero_badge">DESAFIO EM DESTAQUE</string>
+    <string name="home_hero_title">Quiz de Conhecimentos Android</string>
+    <string name="home_hero_desc">20 perguntas práticas para testar seu domínio em desenvolvimento Android.</string>
+    <string name="home_hero_btn">JOGAR QUIZ AGORA</string>
+
+    <string name="home_section_explore">EXPLORAR O APP</string>
+    <string name="home_card_player_subtitle">5 Faixas de Rock</string>
+    <string name="home_card_slides_subtitle">Histórias &amp; Capas</string>
+
+    <string name="home_welcome_title">Projeto PDM II</string>
+    <string name="home_welcome_subtitle">Músicas clássicas do rock, slides com histórias e quiz interativo de Android.</string>
+
+    <string name="home_card_quiz_title">Quiz de Conhecimentos</string>
+    <string name="home_card_quiz_desc">Responda a 20 perguntas interativas sobre desenvolvimento Android e teste seus conhecimentos!</string>
+
+    <string name="home_card_player_title">Player de Música</string>
+    <string name="home_card_player_desc">Ouça grandes sucessos do rock com controle de reprodução e barra de progresso.</string>
+
+    <string name="home_card_slides_title">Slides de Bandas</string>
+    <string name="home_card_slides_desc">Navegue por slides com histórias e capas de álbuns de bandas clássicas.</string>
+
+    <string name="home_card_sobre_title">Sobre o Desenvolvedor</string>
+    <string name="home_card_sobre_desc">Informações sobre o aluno desenvolvedor, disciplina PDM II e versão do aplicativo.</string>
+
+    <string name="sobre_dev_name">Desenvolvedor: JOÃO FELIPE FODÃO</string>
+    <string name="sobre_course">Curso: Informática</string>
+    <string name="sobre_subject">Disciplina: Programação Web</string>
+    <string name="sobre_version">Versão: 1.0.0</string>
+    <string name="sobre_description">Projeto desenvolvido como atividade prática integrando reprodução multimídia (MediaPlayer), navegação por slides (ViewPager2), quiz com 20 perguntas com verificação instantânea e controle por Drawer Navigation.</string>
+</resources>
